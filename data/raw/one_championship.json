@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "title": "ONE SAMURAI 6",
-      "slug": "one-samurai-6",
-      "url": "https://www.onefc.com/events/one-samurai-6/",
-      "utc_timestamp": 1796200200,
-      "location": "Yokohama Buntai, Yokohama",
-      "is_fight_night": false
-    },
-    {
       "title": "ONE Friday Fights 181 & The Inner Circle 41",
       "slug": "one-friday-fights-181",
       "url": "https://www.onefc.com/events/one-friday-fights-181/",
@@ -41,11 +33,27 @@
       "is_fight_night": true
     },
     {
+      "title": "ONE SAMURAI 7",
+      "slug": "one-samurai-7",
+      "url": "https://www.onefc.com/events/one-samurai-7/",
+      "utc_timestamp": 1800088200,
+      "location": "EBARA WAVE Arena Ota, Tokyo",
+      "is_fight_night": false
+    },
+    {
       "title": "ONE: Qatar",
       "slug": "one-qatar",
       "url": "https://www.onefc.com/events/one-qatar/",
       "utc_timestamp": 1806008400,
       "location": "Aspire Dome, Doha",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE SAMURAI 6",
+      "slug": "one-samurai-6",
+      "url": "https://www.onefc.com/events/one-samurai-6/",
+      "utc_timestamp": 1796200200,
+      "location": null,
       "is_fight_night": false
     },
     {
@@ -135,14 +143,6 @@
       "utc_timestamp": 1790989200,
       "location": null,
       "is_fight_night": true
-    },
-    {
-      "title": "ONE Friday Fights 173 & The Inner Circle 33",
-      "slug": "one-friday-fights-173",
-      "url": "https://www.onefc.com/events/one-friday-fights-173/",
-      "utc_timestamp": 1790940600,
-      "location": null,
-      "is_fight_night": false
     }
   ],
   "logo": "https://cdn.onefc.com/wp-content/uploads/2020/01/ONE_logo-1024-w.png"
