@@ -504,7 +504,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 260,
+                "moneyLine": 270,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -531,7 +531,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-165",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "over",
@@ -591,7 +591,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+115",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -619,7 +619,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-170",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -649,7 +649,7 @@
                     "odds": "+125"
                   },
                   "close": {
-                    "odds": "+125",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "home",
@@ -674,7 +674,7 @@
                     "odds": "+180"
                   },
                   "close": {
-                    "odds": "+180",
+                    "odds": "+195",
                     "link": {
                       "rel": [
                         "away",
@@ -699,7 +699,7 @@
                     "odds": "+260"
                   },
                   "close": {
-                    "odds": "+260",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "draw",
@@ -720,7 +720,7 @@
                   }
                 }
               },
-              "details": "LIM +125"
+              "details": "LIM +115"
             }
           ],
           "wasSuspended": false,
@@ -3060,8 +3060,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $288",
-              "numberAvailable": 752,
+              "summary": "Tickets as low as $246",
+              "numberAvailable": 707,
               "links": [
                 {
                   "href": "https://www.vividseats.com/chelsea-fc-tickets-stamford-bridge-12-5-2026--sports-soccer/production/7188661?wsUser=717"
@@ -3585,7 +3585,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+120",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "over",
@@ -3613,7 +3613,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-150",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "under",
@@ -3645,7 +3645,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-135",
+                    "odds": "-130",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -4388,7 +4388,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "-165",
+                    "odds": "-155",
                     "link": {
                       "rel": [
                         "over",
@@ -4416,7 +4416,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "+135",
+                    "odds": "+125",
                     "link": {
                       "rel": [
                         "under",
@@ -4506,7 +4506,7 @@
                     "odds": "-230"
                   },
                   "close": {
-                    "odds": "-255",
+                    "odds": "-260",
                     "link": {
                       "rel": [
                         "home",
@@ -4531,7 +4531,7 @@
                     "odds": "+550"
                   },
                   "close": {
-                    "odds": "+650",
+                    "odds": "+700",
                     "link": {
                       "rel": [
                         "away",
@@ -4577,7 +4577,7 @@
                   }
                 }
               },
-              "details": "BOU -255"
+              "details": "BOU -260"
             }
           ],
           "wasSuspended": false,
@@ -4665,8 +4665,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $60",
-              "numberAvailable": 1180,
+              "summary": "Tickets as low as $32",
+              "numberAvailable": 1175,
               "links": [
                 {
                   "href": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-5-2026--sports-soccer/production/7188657?wsUser=717"
@@ -5234,7 +5234,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-160",
+                    "odds": "-165",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -5452,7 +5452,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $270",
-              "numberAvailable": 52,
+              "numberAvailable": 53,
               "links": [
                 {
                   "href": "https://www.vividseats.com/leeds-united-fc-tickets-elland-road-12-5-2026--sports-soccer/production/7188665?wsUser=717"
@@ -5934,7 +5934,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 360,
+                "moneyLine": 370,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -6021,7 +6021,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -6079,7 +6079,7 @@
                     "odds": "-190"
                   },
                   "close": {
-                    "odds": "-215",
+                    "odds": "-225",
                     "link": {
                       "rel": [
                         "home",
@@ -6104,7 +6104,7 @@
                     "odds": "+475"
                   },
                   "close": {
-                    "odds": "+550",
+                    "odds": "+600",
                     "link": {
                       "rel": [
                         "away",
@@ -6129,7 +6129,7 @@
                     "odds": "+330"
                   },
                   "close": {
-                    "odds": "+360",
+                    "odds": "+370",
                     "link": {
                       "rel": [
                         "draw",
@@ -6150,7 +6150,7 @@
                   }
                 }
               },
-              "details": "LEE -215"
+              "details": "LEE -225"
             }
           ],
           "wasSuspended": false,
@@ -6238,8 +6238,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $111",
-              "numberAvailable": 3999,
+              "summary": "Tickets as low as $106",
+              "numberAvailable": 3789,
               "links": [
                 {
                   "href": "https://www.vividseats.com/manchester-united-fc-tickets-old-trafford-football-ground-12-5-2026--sports-soccer/production/7188667?wsUser=717"
@@ -6748,7 +6748,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+120",
+                    "odds": "+115",
                     "link": {
                       "rel": [
                         "over",
@@ -6776,7 +6776,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-150",
+                    "odds": "-145",
                     "link": {
                       "rel": [
                         "under",
@@ -7611,7 +7611,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-185",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -7639,7 +7639,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "+130",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -7669,7 +7669,7 @@
                     "odds": "+190"
                   },
                   "close": {
-                    "odds": "+190",
+                    "odds": "+200",
                     "link": {
                       "rel": [
                         "home",
@@ -7694,7 +7694,7 @@
                     "odds": "+135"
                   },
                   "close": {
-                    "odds": "+145",
+                    "odds": "+140",
                     "link": {
                       "rel": [
                         "away",
@@ -7740,7 +7740,7 @@
                   }
                 }
               },
-              "details": "BHA +145"
+              "details": "BHA +140"
             }
           ],
           "wasSuspended": false,
@@ -7828,8 +7828,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $295",
-              "numberAvailable": 138,
+              "summary": "Tickets as low as $262",
+              "numberAvailable": 128,
               "links": [
                 {
                   "href": "https://www.vividseats.com/brentford-fc-tickets-gtech-community-stadium-12-5-2026--sports-soccer/production/7188659?wsUser=717"
@@ -8311,7 +8311,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 300,
+                "moneyLine": 295,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -8398,7 +8398,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-130",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -8426,7 +8426,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-110",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -8456,7 +8456,7 @@
                     "odds": "+245"
                   },
                   "close": {
-                    "odds": "+235",
+                    "odds": "+225",
                     "link": {
                       "rel": [
                         "home",
@@ -8481,7 +8481,7 @@
                     "odds": "-105"
                   },
                   "close": {
-                    "odds": "+100",
+                    "odds": "+105",
                     "link": {
                       "rel": [
                         "away",
@@ -8506,7 +8506,7 @@
                     "odds": "+295"
                   },
                   "close": {
-                    "odds": "+300",
+                    "odds": "+295",
                     "link": {
                       "rel": [
                         "draw",
@@ -8527,7 +8527,7 @@
                   }
                 }
               },
-              "details": "MNC +100"
+              "details": "MNC +105"
             }
           ],
           "wasSuspended": false,
@@ -9119,7 +9119,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 240,
+                "moneyLine": 235,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -9146,7 +9146,7 @@
                   },
                   "close": {
                     "line": "o2.5",
-                    "odds": "+120",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "over",
@@ -9174,7 +9174,7 @@
                   },
                   "close": {
                     "line": "u2.5",
-                    "odds": "-145",
+                    "odds": "-135",
                     "link": {
                       "rel": [
                         "under",
@@ -9206,7 +9206,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -9234,7 +9234,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "-120",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -9264,7 +9264,7 @@
                     "odds": "-110"
                   },
                   "close": {
-                    "odds": "-105",
+                    "odds": "+100",
                     "link": {
                       "rel": [
                         "home",
@@ -9289,7 +9289,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+320",
+                    "odds": "+300",
                     "link": {
                       "rel": [
                         "away",
@@ -9314,7 +9314,7 @@
                     "odds": "+240"
                   },
                   "close": {
-                    "odds": "+240",
+                    "odds": "+235",
                     "link": {
                       "rel": [
                         "draw",
@@ -9335,7 +9335,7 @@
                   }
                 }
               },
-              "details": "ALA -105"
+              "details": "ALA +100"
             }
           ],
           "wasSuspended": false,
@@ -9594,7 +9594,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "10068"
+                  "id": "10643"
                 }
               },
               "statistics": [],
@@ -9954,7 +9954,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+125",
+                    "odds": "+130",
                     "link": {
                       "rel": [
                         "over",
@@ -9982,7 +9982,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-155",
+                    "odds": "-160",
                     "link": {
                       "rel": [
                         "under",
@@ -11527,7 +11527,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 330,
+                "moneyLine": 320,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -11582,7 +11582,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-120",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "under",
@@ -11614,7 +11614,7 @@
                   },
                   "close": {
                     "line": "-0.5",
-                    "odds": "-140",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -11642,7 +11642,7 @@
                   },
                   "close": {
                     "line": "+0.5",
-                    "odds": "+100",
+                    "odds": "-110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -11672,7 +11672,7 @@
                     "odds": "-140"
                   },
                   "close": {
-                    "odds": "-125",
+                    "odds": "-115",
                     "link": {
                       "rel": [
                         "home",
@@ -11697,7 +11697,7 @@
                     "odds": "+300"
                   },
                   "close": {
-                    "odds": "+285",
+                    "odds": "+270",
                     "link": {
                       "rel": [
                         "away",
@@ -11722,7 +11722,7 @@
                     "odds": "+330"
                   },
                   "close": {
-                    "odds": "+330",
+                    "odds": "+320",
                     "link": {
                       "rel": [
                         "draw",
@@ -11743,7 +11743,7 @@
                   }
                 }
               },
-              "details": "VIL -125"
+              "details": "VIL -115"
             }
           ],
           "wasSuspended": false,
@@ -12320,7 +12320,7 @@
                 "priority": 1
               },
               "drawOdds": {
-                "moneyLine": 850,
+                "moneyLine": 800,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -12515,7 +12515,7 @@
                     "odds": "+1000"
                   },
                   "close": {
-                    "odds": "+850",
+                    "odds": "+800",
                     "link": {
                       "rel": [
                         "draw",
@@ -12981,7 +12981,7 @@
                   }
                 ],
                 "venue": {
-                  "id": "3555"
+                  "id": "2271"
                 }
               },
               "statistics": [],
@@ -13108,7 +13108,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 425,
+                "moneyLine": 400,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13135,7 +13135,7 @@
                   },
                   "close": {
                     "line": "o3.5",
-                    "odds": "+100",
+                    "odds": "-105",
                     "link": {
                       "rel": [
                         "over",
@@ -13163,7 +13163,7 @@
                   },
                   "close": {
                     "line": "u3.5",
-                    "odds": "-130",
+                    "odds": "-120",
                     "link": {
                       "rel": [
                         "under",
@@ -13195,7 +13195,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-140",
+                    "odds": "-150",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -13223,7 +13223,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+100",
+                    "odds": "+110",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -13278,7 +13278,7 @@
                     "odds": "-200"
                   },
                   "close": {
-                    "odds": "-240",
+                    "odds": "-225",
                     "link": {
                       "rel": [
                         "away",
@@ -13303,7 +13303,7 @@
                     "odds": "+370"
                   },
                   "close": {
-                    "odds": "+425",
+                    "odds": "+400",
                     "link": {
                       "rel": [
                         "draw",
@@ -13324,7 +13324,7 @@
                   }
                 }
               },
-              "details": "PSG -240"
+              "details": "PSG -225"
             }
           ],
           "wasSuspended": false,
@@ -13890,7 +13890,7 @@
                 ]
               },
               "drawOdds": {
-                "moneyLine": 350,
+                "moneyLine": 360,
                 "link": {
                   "language": "en-US",
                   "rel": [
@@ -13977,7 +13977,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "+125",
+                    "odds": "+120",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -14005,7 +14005,7 @@
                   },
                   "close": {
                     "line": "+1.5",
-                    "odds": "-180",
+                    "odds": "-170",
                     "link": {
                       "rel": [
                         "awaySpread",
@@ -14035,7 +14035,7 @@
                     "odds": "-200"
                   },
                   "close": {
-                    "odds": "-210",
+                    "odds": "-220",
                     "link": {
                       "rel": [
                         "home",
@@ -14060,7 +14060,7 @@
                     "odds": "+500"
                   },
                   "close": {
-                    "odds": "+550",
+                    "odds": "+600",
                     "link": {
                       "rel": [
                         "away",
@@ -14085,7 +14085,7 @@
                     "odds": "+320"
                   },
                   "close": {
-                    "odds": "+350",
+                    "odds": "+360",
                     "link": {
                       "rel": [
                         "draw",
@@ -14106,7 +14106,7 @@
                   }
                 }
               },
-              "details": "LILL -210"
+              "details": "LILL -220"
             }
           ],
           "wasSuspended": false,
@@ -15497,7 +15497,7 @@
                   },
                   "close": {
                     "line": "-1.5",
-                    "odds": "-120",
+                    "odds": "-125",
                     "link": {
                       "rel": [
                         "homeSpread",
@@ -15840,7 +15840,10 @@
                     "isPremium": false,
                     "isHidden": false
                   }
-                ]
+                ],
+                "venue": {
+                  "id": "6856"
+                }
               },
               "statistics": [],
               "leaders": [
@@ -17334,7 +17337,7 @@
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "891",
-                  "rankDisplayValue": "4th"
+                  "rankDisplayValue": "5th"
                 },
                 {
                   "name": "fieldGoalPct",
@@ -17364,7 +17367,7 @@
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "2422",
-                  "rankDisplayValue": "6th"
+                  "rankDisplayValue": "8th"
                 },
                 {
                   "name": "threePointPct",
@@ -17999,8 +18002,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $90",
-              "numberAvailable": 1263,
+              "summary": "Tickets as low as $86",
+              "numberAvailable": 829,
               "links": [
                 {
                   "href": "https://www.vividseats.com/atlanta-hawks-tickets-state-farm-arena-12-4-2026--sports-nba-basketball/production/7502750?wsUser=717"
@@ -18053,7 +18056,7 @@
                 "displayName": "Draft Kings"
               },
               "details": "PHI -1.5",
-              "overUnder": 227.5,
+              "overUnder": 226.5,
               "spread": 1.5,
               "awayTeamOdds": {
                 "favorite": true,
@@ -18086,7 +18089,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "-101",
+                    "odds": "-104",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -18118,7 +18121,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-117",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -18155,7 +18158,7 @@
                 "home": {
                   "close": {
                     "line": "+1.5",
-                    "odds": "-106",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -18189,7 +18192,7 @@
                 "away": {
                   "close": {
                     "line": "-1.5",
-                    "odds": "-114",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -18226,8 +18229,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o227.5",
-                    "odds": "-110",
+                    "line": "o226.5",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -18235,7 +18238,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35102241%3Foutcomes%3D0OU87454410O22750_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35102241%3Foutcomes%3D0OU87454410O22650_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -18248,7 +18251,7 @@
                           "gameId": 401909450,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:227.5"
+                          "betDetails": "Over:226.5"
                         }
                       }
                     }
@@ -18260,8 +18263,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u227.5",
-                    "odds": "-110",
+                    "line": "u226.5",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -18269,7 +18272,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35102241%3Foutcomes%3D0OU87454410U22750_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35102241%3Foutcomes%3D0OU87454410U22650_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -18282,7 +18285,7 @@
                           "gameId": 401909450,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:227.5"
+                          "betDetails": "Under:226.5"
                         }
                       }
                     }
@@ -18530,13 +18533,13 @@
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "1848",
-                  "rankDisplayValue": "10th"
+                  "rankDisplayValue": "11th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "851",
-                  "rankDisplayValue": "Tied-9th"
+                  "rankDisplayValue": "11th"
                 },
                 {
                   "name": "fieldGoalPct",
@@ -18941,7 +18944,7 @@
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "462",
-                  "rankDisplayValue": "3rd"
+                  "rankDisplayValue": "4th"
                 },
                 {
                   "name": "points",
@@ -18965,7 +18968,7 @@
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "296",
-                  "rankDisplayValue": "6th"
+                  "rankDisplayValue": "7th"
                 },
                 {
                   "name": "avgPoints",
@@ -18982,6 +18985,24 @@
                   "abbreviation": "3P%",
                   "displayValue": "34.3",
                   "rankDisplayValue": "1st"
+                }
+              ],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Total",
+                  "type": "total",
+                  "summary": "18-5"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "10-3"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "8-2"
                 }
               ],
               "leaders": [
@@ -19145,24 +19166,6 @@
                     }
                   ]
                 }
-              ],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Total",
-                  "type": "total",
-                  "summary": "18-5"
-                },
-                {
-                  "name": "Home",
-                  "type": "home",
-                  "summary": "10-3"
-                },
-                {
-                  "name": "Road",
-                  "type": "road",
-                  "summary": "8-2"
-                }
               ]
             }
           ],
@@ -19208,7 +19211,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $41",
-              "numberAvailable": 1849,
+              "numberAvailable": 1535,
               "links": [
                 {
                   "href": "https://www.vividseats.com/dallas-mavericks-tickets-american-airlines-center---tx-12-4-2026--sports-nba-basketball/production/7502777?wsUser=717"
@@ -19308,7 +19311,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+276",
+                    "odds": "+263",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -19340,7 +19343,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-345",
+                    "odds": "-327",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -19377,7 +19380,7 @@
                 "home": {
                   "close": {
                     "line": "+8.5",
-                    "odds": "-110",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -19411,7 +19414,7 @@
                 "away": {
                   "close": {
                     "line": "-8.5",
-                    "odds": "-110",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -19449,7 +19452,7 @@
                 "over": {
                   "close": {
                     "line": "o223.5",
-                    "odds": "-112",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -19483,7 +19486,7 @@
                 "under": {
                   "close": {
                     "line": "u223.5",
-                    "odds": "-108",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -19746,19 +19749,19 @@
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "582",
-                  "rankDisplayValue": "3rd"
+                  "rankDisplayValue": "5th"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "1814",
-                  "rankDisplayValue": "4th"
+                  "rankDisplayValue": "5th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "840",
-                  "rankDisplayValue": "4th"
+                  "rankDisplayValue": "5th"
                 },
                 {
                   "name": "fieldGoalPct",
@@ -19788,7 +19791,7 @@
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "2341",
-                  "rankDisplayValue": "4th"
+                  "rankDisplayValue": "5th"
                 },
                 {
                   "name": "threePointPct",
@@ -20422,8 +20425,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $31",
-              "numberAvailable": 2533,
+              "summary": "Tickets as low as $25",
+              "numberAvailable": 2496,
               "links": [
                 {
                   "href": "https://www.vividseats.com/detroit-pistons-tickets-little-caesars-arena-12-4-2026--sports-nba-basketball/production/7502785?wsUser=717"
@@ -20936,30 +20939,30 @@
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "971"
+                  "displayValue": "1023"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "46.2"
+                  "displayValue": "46.5"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "526",
-                  "rankDisplayValue": "Tied-12th"
+                  "displayValue": "552",
+                  "rankDisplayValue": "10th"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "1827",
-                  "rankDisplayValue": "11th"
+                  "displayValue": "1917",
+                  "rankDisplayValue": "7th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
-                  "displayValue": "828",
-                  "rankDisplayValue": "11th"
+                  "displayValue": "868",
+                  "rankDisplayValue": "10th"
                 },
                 {
                   "name": "fieldGoalPct",
@@ -20970,60 +20973,60 @@
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
-                  "displayValue": "78.1",
+                  "displayValue": "78.5",
                   "rankDisplayValue": "9th"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
-                  "displayValue": "590",
+                  "displayValue": "615",
                   "rankDisplayValue": "3rd"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
-                  "displayValue": "461",
-                  "rankDisplayValue": "4th"
+                  "displayValue": "483",
+                  "rankDisplayValue": "3rd"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
-                  "displayValue": "2434",
-                  "rankDisplayValue": "8th"
+                  "displayValue": "2552",
+                  "rankDisplayValue": "7th"
                 },
                 {
                   "name": "threePointPct",
                   "abbreviation": "3P%",
-                  "displayValue": "34.7",
+                  "displayValue": "34.9",
                   "rankDisplayValue": "10th"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "913",
+                  "displayValue": "955",
                   "rankDisplayValue": "1st"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
-                  "displayValue": "317",
-                  "rankDisplayValue": "3rd"
+                  "displayValue": "333",
+                  "rankDisplayValue": "1st"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
-                  "displayValue": "115.9"
+                  "displayValue": "116.0"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "25.0"
+                  "displayValue": "25.1"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "34.7",
-                  "rankDisplayValue": "3rd"
+                  "displayValue": "34.9",
+                  "rankDisplayValue": "1st"
                 }
               ],
               "records": [
@@ -21052,8 +21055,8 @@
                   "abbreviation": "PTS",
                   "leaders": [
                     {
-                      "displayValue": "23.7",
-                      "value": 23.736841201782227,
+                      "displayValue": "23.9",
+                      "value": 23.899999618530273,
                       "athlete": {
                         "id": "4683021",
                         "fullName": "Deni Avdija",
@@ -21092,8 +21095,8 @@
                   "abbreviation": "REB",
                   "leaders": [
                     {
-                      "displayValue": "11.3",
-                      "value": 11.333333015441895,
+                      "displayValue": "11.5",
+                      "value": 11.454545021057129,
                       "athlete": {
                         "id": "5105565",
                         "fullName": "Donovan Clingan",
@@ -21132,8 +21135,8 @@
                   "abbreviation": "AST",
                   "leaders": [
                     {
-                      "displayValue": "5.9",
-                      "value": 5.8947367668151855,
+                      "displayValue": "6.1",
+                      "value": 6.099999904632568,
                       "athlete": {
                         "id": "4683021",
                         "fullName": "Deni Avdija",
@@ -21172,8 +21175,8 @@
                   "abbreviation": "RAT",
                   "leaders": [
                     {
-                      "displayValue": "23.7 PPG, 7.1 RPG, 5.9 APG, 1.1 SPG, 0.5 BPG",
-                      "value": 40.62105178833008,
+                      "displayValue": "23.9 PPG, 7.1 RPG, 6.1 APG, 1.0 SPG, 0.5 BPG",
+                      "value": 41.18000030517578,
                       "athlete": {
                         "id": "4683021",
                         "fullName": "Deni Avdija",
@@ -21388,7 +21391,7 @@
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "330",
-                  "rankDisplayValue": "1st"
+                  "rankDisplayValue": "2nd"
                 },
                 {
                   "name": "avgPoints",
@@ -21403,7 +21406,8 @@
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "37.0"
+                  "displayValue": "37.0",
+                  "rankDisplayValue": "1st"
                 }
               ],
               "records": [
@@ -21623,8 +21627,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $19",
-              "numberAvailable": 1535,
+              "summary": "Tickets as low as $18",
+              "numberAvailable": 1497,
               "links": [
                 {
                   "href": "https://www.vividseats.com/portland-trail-blazers-tickets-moda-center-12-4-2026--sports-nba-basketball/production/7502849?wsUser=717"
