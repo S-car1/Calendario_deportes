@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "title": "ONE Friday Fights 181 & The Inner Circle 41",
-      "slug": "one-friday-fights-181",
-      "url": "https://www.onefc.com/events/one-friday-fights-181/",
-      "utc_timestamp": 1796383800,
-      "location": "Lumpinee Stadium, Bangkok",
-      "is_fight_night": false
-    },
-    {
       "title": "ONE Friday Fights 182 & The Inner Circle 42",
       "slug": "one-friday-fights-182",
       "url": "https://www.onefc.com/events/one-friday-fights-182/",
@@ -46,6 +38,14 @@
       "url": "https://www.onefc.com/events/one174/",
       "utc_timestamp": 1806008400,
       "location": "Aspire Dome, Doha",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 181 & The Inner Circle 41",
+      "slug": "one-friday-fights-181",
+      "url": "https://www.onefc.com/events/one-friday-fights-181/",
+      "utc_timestamp": 1796383800,
+      "location": null,
       "is_fight_night": false
     },
     {
@@ -135,14 +135,6 @@
       "utc_timestamp": 1791545400,
       "location": null,
       "is_fight_night": false
-    },
-    {
-      "title": "ONE Fight Night 48: Erdogan vs. Elliott on Prime Video",
-      "slug": "onefightnight48",
-      "url": "https://www.onefc.com/events/onefightnight48/",
-      "utc_timestamp": 1790989200,
-      "location": null,
-      "is_fight_night": true
     }
   ],
   "logo": "https://cdn.onefc.com/wp-content/uploads/2020/01/ONE_logo-1024-w.png"
