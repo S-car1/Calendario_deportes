@@ -1,452 +1,10 @@
 {
-  "generated_at": "2026-12-06T18:24:07.950629+00:00",
+  "generated_at": "2026-12-07T23:27:46.865600+00:00",
   "window": {
-    "start": "2026-12-06T00:00:00+00:00",
-    "end": "2026-12-08T00:00:00+00:00"
+    "start": "2026-12-07T00:00:00+00:00",
+    "end": "2026-12-09T00:00:00+00:00"
   },
   "events": [
-    {
-      "id": "espn-401850714",
-      "sport": "football",
-      "competition": "Liga de Primera (Chile)",
-      "competition_tier": "liga-de-primera-chile",
-      "date_utc": "2026-12-06T21:00Z",
-      "home": "Universidad de Chile",
-      "away": "Unión La Calera",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4139.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10144.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/86.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [
-        "Chile",
-        "Universidad de Chile"
-      ],
-      "streaming_chile": [
-        "TNT Sports",
-        "HBO Max",
-        "Canal 13 (1 partido/fecha, gratis)"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 140
-    },
-    {
-      "id": "espn-401937453",
-      "sport": "football",
-      "competition": "Liga Profesional Argentina",
-      "competition_tier": "liga-profesional-argentina",
-      "date_utc": "2026-12-06T22:00Z",
-      "home": "River Plate",
-      "away": "Independiente",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [
-        "Independiente",
-        "River Plate"
-      ],
-      "streaming_chile": [
-        "ESPN",
-        "Disney+"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 120
-    },
-    {
-      "id": "espn-401850708",
-      "sport": "football",
-      "competition": "Liga de Primera (Chile)",
-      "competition_tier": "liga-de-primera-chile",
-      "date_utc": "2026-12-06T21:00Z",
-      "home": "Cobresal",
-      "away": "Colo Colo",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4133.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2688.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/86.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [
-        "Colo Colo"
-      ],
-      "streaming_chile": [
-        "TNT Sports",
-        "HBO Max",
-        "Canal 13 (1 partido/fecha, gratis)"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 115
-    },
-    {
-      "id": "espn-401879209",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_tier": "premier-league",
-      "date_utc": "2026-12-06T16:30Z",
-      "home": "Tottenham Hotspur",
-      "away": "Arsenal",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "status": "Full Time",
-      "importance": [
-        "North London Derby"
-      ],
-      "followed_entities": [
-        "Arsenal"
-      ],
-      "streaming_chile": [
-        "ESPN",
-        "DGO",
-        "Disney+ Premium"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 105
-    },
-    {
-      "id": "espn-401882785",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_tier": "laliga",
-      "date_utc": "2026-12-06T15:15Z",
-      "home": "Athletic Club",
-      "away": "Real Madrid",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
-      "status": "Full Time",
-      "importance": [],
-      "followed_entities": [
-        "Real Madrid"
-      ],
-      "streaming_chile": [
-        "ESPN",
-        "DGO",
-        "Disney+ Premium"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 75
-    },
-    {
-      "id": "espn-401850711",
-      "sport": "football",
-      "competition": "Liga de Primera (Chile)",
-      "competition_tier": "liga-de-primera-chile",
-      "date_utc": "2026-12-06T15:00Z",
-      "home": "Universidad de Concepción",
-      "away": "Universidad Católica",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5362.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/885.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/86.png",
-      "status": "Full Time",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "TNT Sports",
-        "HBO Max",
-        "Canal 13 (1 partido/fecha, gratis)"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 40
-    },
-    {
-      "id": "espn-401850712",
-      "sport": "football",
-      "competition": "Liga de Primera (Chile)",
-      "competition_tier": "liga-de-primera-chile",
-      "date_utc": "2026-12-06T21:00Z",
-      "home": "O'Higgins",
-      "away": "Coquimbo Unido",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6072.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8186.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/86.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "TNT Sports",
-        "HBO Max",
-        "Canal 13 (1 partido/fecha, gratis)"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 40
-    },
-    {
-      "id": "espn-401937096",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-06T20:30Z",
-      "home": "Houston Rockets",
-      "away": "Phoenix Suns",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "Prime Video"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401937097",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-06T22:00Z",
-      "home": "Utah Jazz",
-      "away": "Milwaukee Bucks",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "Prime Video"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401937098",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-06T23:00Z",
-      "home": "Cleveland Cavaliers",
-      "away": "Orlando Magic",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "Prime Video"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401937099",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-06T23:00Z",
-      "home": "New York Knicks",
-      "away": "Washington Wizards",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "Prime Video"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401882781",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_tier": "laliga",
-      "date_utc": "2026-12-06T13:00Z",
-      "home": "Osasuna",
-      "away": "Elche",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
-      "status": "Full Time",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "ESPN",
-        "DGO",
-        "Disney+ Premium"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 25
-    },
-    {
-      "id": "espn-401879212",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_tier": "premier-league",
-      "date_utc": "2026-12-06T14:00Z",
-      "home": "Everton",
-      "away": "Fulham",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "status": "Full Time",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "ESPN",
-        "DGO",
-        "Disney+ Premium"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 25
-    },
-    {
-      "id": "espn-401878748",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_tier": "premier-league",
-      "date_utc": "2026-12-06T14:00Z",
-      "home": "Newcastle United",
-      "away": "Sunderland",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "status": "Full Time",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "ESPN",
-        "DGO",
-        "Disney+ Premium"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 25
-    },
-    {
-      "id": "espn-401882782",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_tier": "laliga",
-      "date_utc": "2026-12-06T17:30Z",
-      "home": "Getafe",
-      "away": "Valencia",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
-      "status": "Halftime",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "ESPN",
-        "DGO",
-        "Disney+ Premium"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 25
-    },
-    {
-      "id": "espn-401882784",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_tier": "laliga",
-      "date_utc": "2026-12-06T20:00Z",
-      "home": "Atlético Madrid",
-      "away": "Real Betis",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "ESPN",
-        "DGO",
-        "Disney+ Premium"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 25
-    },
-    {
-      "id": "espn-401876377",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_tier": "ligue-1",
-      "date_utc": "2026-12-06T14:00Z",
-      "home": "Troyes",
-      "away": "Lyon",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
-      "status": "Full Time",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "ESPN",
-        "DGO",
-        "Disney+ Premium"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 18
-    },
-    {
-      "id": "espn-401876380",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_tier": "ligue-1",
-      "date_utc": "2026-12-06T16:15Z",
-      "home": "Stade Rennais",
-      "away": "Brest",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
-      "status": "Full Time",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "ESPN",
-        "DGO",
-        "Disney+ Premium"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 18
-    },
-    {
-      "id": "espn-401876383",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_tier": "ligue-1",
-      "date_utc": "2026-12-06T19:45Z",
-      "home": "Marseille",
-      "away": "Nice",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "ESPN",
-        "DGO",
-        "Disney+ Premium"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 18
-    },
     {
       "id": "espn-401882778",
       "sport": "football",
@@ -458,7 +16,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
       "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
-      "status": "Scheduled",
+      "status": "Full Time",
       "importance": [],
       "followed_entities": [
         "Sevilla"
@@ -473,20 +31,21 @@
       "relevance_score": 75
     },
     {
-      "id": "espn-401937487",
+      "id": "espn-401915285",
       "sport": "football",
-      "competition": "Liga Profesional Argentina",
-      "competition_tier": "liga-profesional-argentina",
-      "date_utc": "2026-12-07T01:00Z",
-      "home": "Rosario Central",
-      "away": "Boca Juniors",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/1.png",
+      "competition": "UEFA Champions League",
+      "competition_tier": "champions-league",
+      "date_utc": "2026-12-08T20:00Z",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
       "status": "Scheduled",
       "importance": [],
       "followed_entities": [
-        "Boca Juniors"
+        "Barcelona",
+        "Manchester City"
       ],
       "streaming_chile": [
         "ESPN",
@@ -494,18 +53,66 @@
       ],
       "source": "espn-api",
       "notes": null,
-      "relevance_score": 70
+      "relevance_score": 110
     },
     {
-      "id": "espn-401937100",
+      "id": "espn-401915284",
+      "sport": "football",
+      "competition": "UEFA Champions League",
+      "competition_tier": "champions-league",
+      "date_utc": "2026-12-08T20:00Z",
+      "home": "Bayern Munich",
+      "away": "Slavia Prague",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+      "status": "Scheduled",
+      "importance": [],
+      "followed_entities": [
+        "Bayern Munich"
+      ],
+      "streaming_chile": [
+        "ESPN",
+        "Disney+"
+      ],
+      "source": "espn-api",
+      "notes": null,
+      "relevance_score": 60
+    },
+    {
+      "id": "espn-401915371",
+      "sport": "football",
+      "competition": "UEFA Champions League",
+      "competition_tier": "champions-league",
+      "date_utc": "2026-12-08T20:00Z",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+      "status": "Scheduled",
+      "importance": [],
+      "followed_entities": [
+        "Manchester United"
+      ],
+      "streaming_chile": [
+        "ESPN",
+        "Disney+"
+      ],
+      "source": "espn-api",
+      "notes": null,
+      "relevance_score": 60
+    },
+    {
+      "id": "espn-401937103",
       "sport": "basketball",
       "competition": "NBA",
       "competition_tier": "nba",
-      "date_utc": "2026-12-07T00:00Z",
-      "home": "Minnesota Timberwolves",
-      "away": "LA Clippers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "date_utc": "2026-12-08T00:00Z",
+      "home": "Indiana Pacers",
+      "away": "Miami Heat",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
       "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
       "status": "Scheduled",
       "importance": [],
@@ -518,15 +125,15 @@
       "relevance_score": 35
     },
     {
-      "id": "espn-401937101",
+      "id": "espn-401937104",
       "sport": "basketball",
       "competition": "NBA",
       "competition_tier": "nba",
-      "date_utc": "2026-12-07T00:00Z",
-      "home": "Oklahoma City Thunder",
-      "away": "Los Angeles Lakers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "date_utc": "2026-12-08T00:30Z",
+      "home": "Toronto Raptors",
+      "away": "Charlotte Hornets",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
       "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
       "status": "Scheduled",
       "importance": [],
@@ -539,15 +146,15 @@
       "relevance_score": 35
     },
     {
-      "id": "espn-401937102",
+      "id": "espn-401937105",
       "sport": "basketball",
       "competition": "NBA",
       "competition_tier": "nba",
-      "date_utc": "2026-12-07T02:00Z",
-      "home": "Denver Nuggets",
-      "away": "Sacramento Kings",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "date_utc": "2026-12-08T01:00Z",
+      "home": "Chicago Bulls",
+      "away": "Brooklyn Nets",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
       "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
       "status": "Scheduled",
       "importance": [],
@@ -558,6 +165,159 @@
       "source": "espn-api",
       "notes": null,
       "relevance_score": 35
+    },
+    {
+      "id": "espn-401937106",
+      "sport": "basketball",
+      "competition": "NBA",
+      "competition_tier": "nba",
+      "date_utc": "2026-12-08T01:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Golden State Warriors",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
+      "status": "Scheduled",
+      "importance": [],
+      "followed_entities": [],
+      "streaming_chile": [
+        "Prime Video"
+      ],
+      "source": "espn-api",
+      "notes": null,
+      "relevance_score": 35
+    },
+    {
+      "id": "espn-401915290",
+      "sport": "football",
+      "competition": "UEFA Champions League",
+      "competition_tier": "champions-league",
+      "date_utc": "2026-12-08T17:45Z",
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+      "status": "Scheduled",
+      "importance": [],
+      "followed_entities": [],
+      "streaming_chile": [
+        "ESPN",
+        "Disney+"
+      ],
+      "source": "espn-api",
+      "notes": null,
+      "relevance_score": 10
+    },
+    {
+      "id": "espn-401915372",
+      "sport": "football",
+      "competition": "UEFA Champions League",
+      "competition_tier": "champions-league",
+      "date_utc": "2026-12-08T17:45Z",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+      "status": "Scheduled",
+      "importance": [],
+      "followed_entities": [],
+      "streaming_chile": [
+        "ESPN",
+        "Disney+"
+      ],
+      "source": "espn-api",
+      "notes": null,
+      "relevance_score": 10
+    },
+    {
+      "id": "espn-401915289",
+      "sport": "football",
+      "competition": "UEFA Champions League",
+      "competition_tier": "champions-league",
+      "date_utc": "2026-12-08T20:00Z",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+      "status": "Scheduled",
+      "importance": [],
+      "followed_entities": [],
+      "streaming_chile": [
+        "ESPN",
+        "Disney+"
+      ],
+      "source": "espn-api",
+      "notes": null,
+      "relevance_score": 10
+    },
+    {
+      "id": "espn-401915288",
+      "sport": "football",
+      "competition": "UEFA Champions League",
+      "competition_tier": "champions-league",
+      "date_utc": "2026-12-08T20:00Z",
+      "home": "AS Roma",
+      "away": "Sporting CP",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+      "status": "Scheduled",
+      "importance": [],
+      "followed_entities": [],
+      "streaming_chile": [
+        "ESPN",
+        "Disney+"
+      ],
+      "source": "espn-api",
+      "notes": null,
+      "relevance_score": 10
+    },
+    {
+      "id": "espn-401915286",
+      "sport": "football",
+      "competition": "UEFA Champions League",
+      "competition_tier": "champions-league",
+      "date_utc": "2026-12-08T20:00Z",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+      "status": "Scheduled",
+      "importance": [],
+      "followed_entities": [],
+      "streaming_chile": [
+        "ESPN",
+        "Disney+"
+      ],
+      "source": "espn-api",
+      "notes": null,
+      "relevance_score": 10
+    },
+    {
+      "id": "espn-401915287",
+      "sport": "football",
+      "competition": "UEFA Champions League",
+      "competition_tier": "champions-league",
+      "date_utc": "2026-12-08T20:00Z",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+      "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2.png",
+      "status": "Scheduled",
+      "importance": [],
+      "followed_entities": [],
+      "streaming_chile": [
+        "ESPN",
+        "Disney+"
+      ],
+      "source": "espn-api",
+      "notes": null,
+      "relevance_score": 10
     }
   ]
 }
