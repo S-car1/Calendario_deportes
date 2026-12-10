@@ -25,6 +25,14 @@
       "is_fight_night": true
     },
     {
+      "title": "ONE Fight Night 51",
+      "slug": "onefightnight51",
+      "url": "https://www.onefc.com/events/onefightnight51/",
+      "utc_timestamp": 1799460000,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": true
+    },
+    {
       "title": "ONE SAMURAI 7",
       "slug": "one-samurai-7",
       "url": "https://www.onefc.com/events/one-samurai-7/",
