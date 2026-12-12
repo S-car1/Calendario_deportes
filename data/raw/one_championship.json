@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "title": "ONE Friday Fights 182 & The Inner Circle 42",
-      "slug": "one-friday-fights-182",
-      "url": "https://www.onefc.com/events/one-friday-fights-182/",
-      "utc_timestamp": 1796988600,
-      "location": "Lumpinee Stadium, Bangkok",
-      "is_fight_night": false
-    },
-    {
       "title": "ONE Friday Fights 183 & The Inner Circle 43",
       "slug": "one-friday-fights-183",
       "url": "https://www.onefc.com/events/one-friday-fights-183/",
@@ -33,6 +25,14 @@
       "is_fight_night": false
     },
     {
+      "title": "ONE Friday Fights 184 & The Inner Circle 44",
+      "slug": "one-friday-fights-184",
+      "url": "https://www.onefc.com/events/one-friday-fights-184/",
+      "utc_timestamp": 1800617400,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
       "title": "ONE Fight Night 51",
       "slug": "onefightnight51",
       "url": "https://www.onefc.com/events/onefightnight51/",
@@ -46,6 +46,14 @@
       "url": "https://www.onefc.com/events/one174/",
       "utc_timestamp": 1806008400,
       "location": "Aspire Dome, Doha",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 182 & The Inner Circle 42",
+      "slug": "one-friday-fights-182",
+      "url": "https://www.onefc.com/events/one-friday-fights-182/",
+      "utc_timestamp": 1796988600,
+      "location": null,
       "is_fight_night": false
     },
     {
@@ -133,14 +141,6 @@
       "slug": "one-friday-fights-175",
       "url": "https://www.onefc.com/events/one-friday-fights-175/",
       "utc_timestamp": 1792150200,
-      "location": null,
-      "is_fight_night": false
-    },
-    {
-      "title": "ONE Friday Fights 174 & The Inner Circle 34",
-      "slug": "one-friday-fights-174",
-      "url": "https://www.onefc.com/events/one-friday-fights-174/",
-      "utc_timestamp": 1791545400,
       "location": null,
       "is_fight_night": false
     }
