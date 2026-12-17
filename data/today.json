@@ -1,83 +1,20 @@
 {
-  "generated_at": "2026-12-16T19:43:40.579914+00:00",
+  "generated_at": "2026-12-17T16:10:34.909355+00:00",
   "window": {
-    "start": "2026-12-16T00:00:00+00:00",
-    "end": "2026-12-18T00:00:00+00:00"
+    "start": "2026-12-17T00:00:00+00:00",
+    "end": "2026-12-19T00:00:00+00:00"
   },
   "events": [
     {
-      "id": "espn-401910117",
+      "id": "espn-401910130",
       "sport": "basketball",
       "competition": "NBA",
       "competition_tier": "nba",
-      "date_utc": "2026-12-17T00:00Z",
-      "home": "Boston Celtics",
-      "away": "Washington Wizards",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "HBO Max"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401910118",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-17T00:00Z",
-      "home": "Charlotte Hornets",
-      "away": "LA Clippers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "HBO Max"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401910119",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-17T00:00Z",
-      "home": "Detroit Pistons",
-      "away": "Phoenix Suns",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "HBO Max"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401910120",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-17T00:00Z",
+      "date_utc": "2026-12-18T00:00Z",
       "home": "Indiana Pacers",
-      "away": "Golden State Warriors",
+      "away": "Portland Trail Blazers",
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
       "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
       "status": "Scheduled",
       "importance": [],
@@ -90,35 +27,14 @@
       "relevance_score": 35
     },
     {
-      "id": "espn-401910121",
+      "id": "espn-401910131",
       "sport": "basketball",
       "competition": "NBA",
       "competition_tier": "nba",
-      "date_utc": "2026-12-17T00:00Z",
-      "home": "Orlando Magic",
-      "away": "Cleveland Cavaliers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "HBO Max"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401910122",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-17T00:30Z",
-      "home": "Brooklyn Nets",
+      "date_utc": "2026-12-18T00:00Z",
+      "home": "Philadelphia 76ers",
       "away": "Dallas Mavericks",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
       "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
       "status": "Scheduled",
@@ -132,15 +48,15 @@
       "relevance_score": 35
     },
     {
-      "id": "espn-401910123",
+      "id": "espn-401910132",
       "sport": "basketball",
       "competition": "NBA",
       "competition_tier": "nba",
-      "date_utc": "2026-12-17T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "San Antonio Spurs",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "date_utc": "2026-12-18T02:00Z",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
       "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
       "status": "Scheduled",
       "importance": [],
@@ -153,130 +69,23 @@
       "relevance_score": 35
     },
     {
-      "id": "espn-401910124",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-17T01:00Z",
-      "home": "Chicago Bulls",
-      "away": "Utah Jazz",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
+      "id": "one-one-friday-fights-183",
+      "sport": "mma",
+      "competition": "ONE Championship",
+      "competition_tier": "one-friday-fights",
+      "date_utc": "2026-12-18T11:30:00+00:00",
+      "home": "ONE Friday Fights 183 & The Inner Circle 43",
+      "away": null,
+      "home_logo": "https://cdn.onefc.com/wp-content/uploads/2020/01/ONE_logo-1024-w.png",
+      "away_logo": null,
+      "league_logo": "https://cdn.onefc.com/wp-content/uploads/2020/01/ONE_logo-1024-w.png",
+      "status": "scheduled",
       "importance": [],
       "followed_entities": [],
-      "streaming_chile": [
-        "HBO Max"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401910125",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-17T01:00Z",
-      "home": "Memphis Grizzlies",
-      "away": "Miami Heat",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "HBO Max"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401910126",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-17T01:00Z",
-      "home": "New Orleans Pelicans",
-      "away": "New York Knicks",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "HBO Max"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401910127",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-17T01:00Z",
-      "home": "Oklahoma City Thunder",
-      "away": "Sacramento Kings",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "HBO Max"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401910128",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-17T01:30Z",
-      "home": "Houston Rockets",
-      "away": "Milwaukee Bucks",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "HBO Max"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
-    },
-    {
-      "id": "espn-401910129",
-      "sport": "basketball",
-      "competition": "NBA",
-      "competition_tier": "nba",
-      "date_utc": "2026-12-17T02:30Z",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Lakers",
-      "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
-      "importance": [],
-      "followed_entities": [],
-      "streaming_chile": [
-        "HBO Max"
-      ],
-      "source": "espn-api",
-      "notes": null,
-      "relevance_score": 35
+      "streaming_chile": [],
+      "source": "onefc-scrape",
+      "notes": "Lumpinee Stadium, Bangkok",
+      "relevance_score": 8
     }
   ]
 }
