@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:59:39.228727+00:00",
+  "generated_at": "2026-12-18T21:26:51.915840+00:00",
   "window": {
     "start": "2026-12-18T00:00:00+00:00",
     "end": "2026-12-20T00:00:00+00:00"
@@ -21,7 +21,7 @@
       "followed_entities": [],
       "streaming_chile": [],
       "source": "onefc-scrape",
-      "notes": "Lumpinee Stadium, Bangkok",
+      "notes": null,
       "relevance_score": 8
     },
     {
