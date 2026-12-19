@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "title": "ONE Fight Night 50: Bravo Vs. Kouyate",
-      "slug": "onefightnight50",
-      "url": "https://www.onefc.com/events/onefightnight50/",
-      "utc_timestamp": 1797645600,
-      "location": "Lumpinee Stadium, Bangkok",
-      "is_fight_night": true
-    },
-    {
       "title": "ONE SAMURAI 7",
       "slug": "one-samurai-7",
       "url": "https://www.onefc.com/events/one-samurai-7/",
@@ -97,6 +89,14 @@
       "is_fight_night": false
     },
     {
+      "title": "ONE Fight Night 50: Bravo Vs. Kouyate",
+      "slug": "onefightnight50",
+      "url": "https://www.onefc.com/events/onefightnight50/",
+      "utc_timestamp": 1797645600,
+      "location": null,
+      "is_fight_night": true
+    },
+    {
       "title": "ONE Friday Fights 183 & The Inner Circle 43",
       "slug": "one-friday-fights-183",
       "url": "https://www.onefc.com/events/one-friday-fights-183/",
@@ -181,14 +181,6 @@
       "slug": "one-friday-fights-176",
       "url": "https://www.onefc.com/events/one-friday-fights-176/",
       "utc_timestamp": 1793359800,
-      "location": null,
-      "is_fight_night": false
-    },
-    {
-      "title": "ONE SAMURAI 4",
-      "slug": "one-samurai-4",
-      "url": "https://www.onefc.com/events/one-samurai-4/",
-      "utc_timestamp": 1792218600,
       "location": null,
       "is_fight_night": false
     }
