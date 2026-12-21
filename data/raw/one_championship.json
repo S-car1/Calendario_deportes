@@ -9,18 +9,34 @@
       "is_fight_night": false
     },
     {
-      "title": "ONE Friday Fights 184 & The Inner Circle 44",
-      "slug": "one-friday-fights-184",
-      "url": "https://www.onefc.com/events/one-friday-fights-184/",
+      "title": "The Inner Circle 44",
+      "slug": "the-inner-circle-44",
+      "url": "https://www.onefc.com/events/the-inner-circle-44/",
       "utc_timestamp": 1800617400,
       "location": "Lumpinee Stadium, Bangkok",
       "is_fight_night": false
     },
     {
-      "title": "ONE Friday Fights 185 & The Inner Circle 45",
+      "title": "ONE Friday Fights 184",
+      "slug": "one-friday-fights-184",
+      "url": "https://www.onefc.com/events/one-friday-fights-184/",
+      "utc_timestamp": 1800624600,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "The Inner Circle 45",
+      "slug": "the-inner-circle-45",
+      "url": "https://www.onefc.com/events/the-inner-circle-45/",
+      "utc_timestamp": 1801222200,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 185",
       "slug": "one-friday-fights-185",
       "url": "https://www.onefc.com/events/one-friday-fights-185/",
-      "utc_timestamp": 1801222200,
+      "utc_timestamp": 1801229400,
       "location": "Lumpinee Stadium, Bangkok",
       "is_fight_night": false
     },
@@ -33,10 +49,18 @@
       "is_fight_night": true
     },
     {
-      "title": "ONE Friday Fights 186 & The Inner Circle 46",
+      "title": "The Inner Circle 46",
+      "slug": "the-inner-circle-46",
+      "url": "https://www.onefc.com/events/the-inner-circle-46/",
+      "utc_timestamp": 1801827000,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 186",
       "slug": "one-friday-fights-186",
       "url": "https://www.onefc.com/events/one-friday-fights-186/",
-      "utc_timestamp": 1801827000,
+      "utc_timestamp": 1801834200,
       "location": "Lumpinee Stadium, Bangkok",
       "is_fight_night": false
     },
@@ -49,18 +73,34 @@
       "is_fight_night": false
     },
     {
-      "title": "ONE Friday Fights 187 & The Inner Circle 47",
-      "slug": "one-friday-fights-187",
-      "url": "https://www.onefc.com/events/one-friday-fights-187/",
+      "title": "The Inner Circle 47",
+      "slug": "the-inner-circle-47",
+      "url": "https://www.onefc.com/events/the-inner-circle-47/",
       "utc_timestamp": 1802431800,
       "location": "Lumpinee Stadium, Bangkok",
       "is_fight_night": false
     },
     {
-      "title": "ONE Friday Fights 188 & The Inner Circle 48",
+      "title": "ONE Friday Fights 187",
+      "slug": "one-friday-fights-187",
+      "url": "https://www.onefc.com/events/one-friday-fights-187/",
+      "utc_timestamp": 1802439000,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "The Inner Circle 48",
+      "slug": "the-inner-circle-48",
+      "url": "https://www.onefc.com/events/the-inner-circle-48/",
+      "utc_timestamp": 1803036600,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 188",
       "slug": "one-friday-fights-188",
       "url": "https://www.onefc.com/events/one-friday-fights-188/",
-      "utc_timestamp": 1803036600,
+      "utc_timestamp": 1803043800,
       "location": "Lumpinee Stadium, Bangkok",
       "is_fight_night": false
     },
@@ -73,11 +113,83 @@
       "is_fight_night": true
     },
     {
-      "title": "ONE Friday Fights 189 & The Inner Circle 49",
-      "slug": "one-friday-fights-189",
-      "url": "https://www.onefc.com/events/one-friday-fights-189/",
+      "title": "The Inner Circle 49",
+      "slug": "the-inner-circle-49",
+      "url": "https://www.onefc.com/events/the-inner-circle-49/",
       "utc_timestamp": 1803641400,
       "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 189",
+      "slug": "one-friday-fights-189",
+      "url": "https://www.onefc.com/events/one-friday-fights-189/",
+      "utc_timestamp": 1803648600,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "The Inner Circle 50",
+      "slug": "the-inner-circle-50",
+      "url": "https://www.onefc.com/events/the-inner-circle-50/",
+      "utc_timestamp": 1804246200,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 190",
+      "slug": "one-friday-fights-190",
+      "url": "https://www.onefc.com/events/one-friday-fights-190/",
+      "utc_timestamp": 1804253400,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Fight Night 53",
+      "slug": "onefightnight53",
+      "url": "https://www.onefc.com/events/onefightnight53/",
+      "utc_timestamp": 1804298400,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": true
+    },
+    {
+      "title": "The Inner Circle 51",
+      "slug": "the-inner-circle-51",
+      "url": "https://www.onefc.com/events/the-inner-circle-51/",
+      "utc_timestamp": 1804851000,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 191",
+      "slug": "one-friday-fights-191",
+      "url": "https://www.onefc.com/events/one-friday-fights-191/",
+      "utc_timestamp": 1804858200,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "The Inner Circle 52",
+      "slug": "the-inner-circle-52",
+      "url": "https://www.onefc.com/events/the-inner-circle-52/",
+      "utc_timestamp": 1805455800,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 192",
+      "slug": "one-friday-fights-192",
+      "url": "https://www.onefc.com/events/one-friday-fights-192/",
+      "utc_timestamp": 1805463000,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE SAMURAI 9",
+      "slug": "one-samurai-9",
+      "url": "https://www.onefc.com/events/one-samurai-9/",
+      "utc_timestamp": 1805531400,
+      "location": "EBARA WAVE Arena Ota, Tokyo",
       "is_fight_night": false
     },
     {
@@ -86,6 +198,166 @@
       "url": "https://www.onefc.com/events/one174/",
       "utc_timestamp": 1806008400,
       "location": "Aspire Dome, Doha",
+      "is_fight_night": false
+    },
+    {
+      "title": "The Inner Circle 53",
+      "slug": "the-inner-circle-53",
+      "url": "https://www.onefc.com/events/the-inner-circle-53/",
+      "utc_timestamp": 1806665400,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 193",
+      "slug": "one-friday-fights-193",
+      "url": "https://www.onefc.com/events/one-friday-fights-193/",
+      "utc_timestamp": 1806672600,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "The Inner Circle 54",
+      "slug": "the-inner-circle-54",
+      "url": "https://www.onefc.com/events/the-inner-circle-54/",
+      "utc_timestamp": 1807270200,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 194",
+      "slug": "one-friday-fights-194",
+      "url": "https://www.onefc.com/events/one-friday-fights-194/",
+      "utc_timestamp": 1807277400,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Fight Night 54",
+      "slug": "onefightnight54",
+      "url": "https://www.onefc.com/events/onefightnight54/",
+      "utc_timestamp": 1807322400,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": true
+    },
+    {
+      "title": "The Inner Circle 55",
+      "slug": "the-inner-circle-55",
+      "url": "https://www.onefc.com/events/the-inner-circle-55/",
+      "utc_timestamp": 1808479800,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 195",
+      "slug": "one-friday-fights-195",
+      "url": "https://www.onefc.com/events/one-friday-fights-195/",
+      "utc_timestamp": 1808487000,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE SAMURAI 10",
+      "slug": "one-samurai-10",
+      "url": "https://www.onefc.com/events/one-samurai-10/",
+      "utc_timestamp": 1808987400,
+      "location": "GLION Arena, Kobe",
+      "is_fight_night": false
+    },
+    {
+      "title": "The Inner Circle 56",
+      "slug": "the-inner-circle-56",
+      "url": "https://www.onefc.com/events/the-inner-circle-56/",
+      "utc_timestamp": 1809084600,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 196",
+      "slug": "one-friday-fights-196",
+      "url": "https://www.onefc.com/events/one-friday-fights-196/",
+      "utc_timestamp": 1809091800,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE SAMURAI 11",
+      "slug": "one-samurai-11",
+      "url": "https://www.onefc.com/events/one-samurai-11/",
+      "utc_timestamp": 1809505800,
+      "location": "Yokohama Buntai, Yokohama",
+      "is_fight_night": false
+    },
+    {
+      "title": "The Inner Circle 57",
+      "slug": "the-inner-circle-57",
+      "url": "https://www.onefc.com/events/the-inner-circle-57/",
+      "utc_timestamp": 1809689400,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 197",
+      "slug": "one-friday-fights-197",
+      "url": "https://www.onefc.com/events/one-friday-fights-197/",
+      "utc_timestamp": 1809696600,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "The Inner Circle 58",
+      "slug": "the-inner-circle-58",
+      "url": "https://www.onefc.com/events/the-inner-circle-58/",
+      "utc_timestamp": 1810294200,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 198",
+      "slug": "one-friday-fights-198",
+      "url": "https://www.onefc.com/events/one-friday-fights-198/",
+      "utc_timestamp": 1810301400,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Fight Night 55",
+      "slug": "onefightnight55",
+      "url": "https://www.onefc.com/events/onefightnight55/",
+      "utc_timestamp": 1810346400,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": true
+    },
+    {
+      "title": "The Inner Circle 59",
+      "slug": "the-inner-circle-59",
+      "url": "https://www.onefc.com/events/the-inner-circle-59/",
+      "utc_timestamp": 1810899000,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 199",
+      "slug": "one-friday-fights-199",
+      "url": "https://www.onefc.com/events/one-friday-fights-199/",
+      "utc_timestamp": 1810906200,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "The Inner Circle 60",
+      "slug": "one-friday-fights-200",
+      "url": "https://www.onefc.com/events/one-friday-fights-200/",
+      "utc_timestamp": 1811503800,
+      "location": "Lumpinee Stadium, Bangkok",
+      "is_fight_night": false
+    },
+    {
+      "title": "ONE Friday Fights 200",
+      "slug": "one-friday-fights-200-2",
+      "url": "https://www.onefc.com/events/one-friday-fights-200-2/",
+      "utc_timestamp": 1811511000,
+      "location": "Lumpinee Stadium, Bangkok",
       "is_fight_night": false
     },
     {
