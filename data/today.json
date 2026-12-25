@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:56:45.015544+00:00",
+  "generated_at": "2026-12-25T22:18:53.726156+00:00",
   "window": {
     "start": "2026-12-25T00:00:00+00:00",
     "end": "2026-12-27T00:00:00+00:00"
@@ -16,7 +16,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
       "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
+      "status": "Final",
       "importance": [],
       "followed_entities": [],
       "streaming_chile": [
@@ -37,7 +37,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
       "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
+      "status": "Final",
       "importance": [],
       "followed_entities": [],
       "streaming_chile": [
@@ -58,7 +58,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
       "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
+      "status": "In Progress",
       "importance": [],
       "followed_entities": [],
       "streaming_chile": [
