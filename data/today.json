@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:49:57.133042+00:00",
+  "generated_at": "2027-01-01T23:00:16.667023+00:00",
   "window": {
     "start": "2027-01-01T00:00:00+00:00",
     "end": "2027-01-03T00:00:00+00:00"
@@ -16,7 +16,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
       "league_logo": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-      "status": "Scheduled",
+      "status": "In Progress",
       "importance": [],
       "followed_entities": [],
       "streaming_chile": [
@@ -37,7 +37,7 @@
       "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
       "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
       "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-      "status": "Scheduled",
+      "status": "Full Time",
       "importance": [],
       "followed_entities": [],
       "streaming_chile": [
